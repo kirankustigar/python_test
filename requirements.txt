@@ -1,0 +1,5 @@
+#request is flover version
+requests==2.31.0
+
+#leight weight engine flask and its version 
+flask==3.0.2
