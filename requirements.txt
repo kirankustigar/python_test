@@ -1,0 +1,5 @@
+# Flavor version for network data fetching
+requests==2.31.0
+
+# Lightweight web framework engine and its release version
+flask==3.0.2
