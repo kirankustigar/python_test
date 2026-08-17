@@ -1,0 +1,6 @@
+import os
+
+company_name=os.environ.get("COMPANY_NAME")
+
+print(f"Comapny name is {company_name} it's in Benaglore")
+
